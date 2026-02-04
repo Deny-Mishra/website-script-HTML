@@ -1,0 +1,330 @@
+========== NAVBAR ================= -->
+<header class="fixed w-full z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <span class="font-bold tracking-tight text-slate-900">
+      Deny Mishraa
+    </span>
+    <nav class="flex gap-6 text-sm font-medium">
+      <a href="#tools" class="hover:text-secondary">Tools</a>
+      <a href="#about" class="hover:text-secondary">About</a>
+      <a href="#contact" class="hover:text-secondary">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="h-20"></div>
+
+<!-- ================= HERO ================= -->
+<section class="py-24 text-center">
+  <h1 class="text-5xl md:text-6xl font-bold text-slate-900 mb-6">
+    Economic & Labor Analyst
+  </h1>
+  <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+    Quantitative labor market analysis, econometrics, and
+    R-powered data tools for evidence-based policy and decision-making.
+  </p>
+</section>
+
+<!-- ================= TOOLS ================= -->
+<section id="tools" class="relative py-28 overflow-hidden">
+
+  <!-- Quantitative Watermark Background -->
+  <div class="absolute inset-0 opacity-20 pointer-events-none">
+    <svg viewBox="0 0 1200 600" class="w-full h-full">
+      <polyline points="0,420 150,360 300,380 450,300 600,260 750,220 900,180 1050,140 1200,120"
+                fill="none" stroke="#0f172a" stroke-width="4"/>
+      <polyline points="0,460 200,420 400,390 600,340 800,300 1000,260 1200,220"
+                fill="none" stroke="#06b6d4" stroke-width="3"/>
+      <polyline points="0,500 180,480 360,440 540,400 720,360 900,320 1200,280"
+                fill="none" stroke="#f59e0b" stroke-width="3"/>
+      <text x="70" y="120" fill="#0f172a" font-size="28">R² = 0.982</text>
+      <text x="70" y="160" fill="#0f172a" font-size="28">σ² = 1.41</text>
+      <text x="70" y="200" fill="#0f172a" font-size="28">β̂ ≠ 0</text>
+    </svg>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+    <div class="text-center mb-20">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Quantitative Tools
+      </h2>
+      <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+        Interactive analytical tools built in R Shiny for labor economics,
+        business dynamics, and real-time macroeconomic data exploration.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- Tool 1 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">Business Formation Statistics</h3>
+        <p class="text-slate-600 mb-6">
+          Explore U.S. entrepreneurial activity using Census BFS data.
+          Analyze startup dynamics, regional patterns, and business momentum.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-secondary to-amber-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+      <!-- Tool 2 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">QCEW Statewide Ranking</h3>
+        <p class="text-slate-600 mb-6">
+          Rank U.S. states by employment, wages, and industry concentration
+          using BLS QCEW data and econometric indicators.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-accent to-cyan-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+      <!-- Tool 3 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">FRED Web Search</h3>
+        <p class="text-slate-600 mb-6">
+          Intelligent interface for searching and visualizing Federal Reserve
+          Economic Data (FRED) for forecasting and policy analysis.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-green-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-28 bg-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-4xl font-bold mb-6">About</h2>
+    <p class="text-lg text-slate-600 leading-relaxed">
+      I am an Economic Analyst specializing in labor market analysis,
+      econometrics, and applied data science. My work focuses on translating
+      complex economic data into actionable insights for policymakers,
+      researchers, and decision-makers.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-28 bg-slate-900 text-white text-center">
+  <h2 class="text-4xl font-bold mb-6">Contact</h2>
+  <p class="text-lg text-slate-300 mb-10">
+    Interested in collaboration or research opportunities?
+  </p>
+
+  <div class="flex justify-center gap-8">
+    <a href="mailto:ddshmishra@gmail.com" class="hover:text-secondary">Email</a>
+    <a href="https://github.com/Deny-Mishra" target="_blank" class="hover:text-secondary">GitHub</a>
+    <a href="https://www.linkedin.com/in/deny-mishraa-b4207b256/" target="_blank" class="hover:text-secondary">LinkedIn</a>
+  </div>
+</section>
+
+<script>
+  feather.replace();
+</script>
+
+</body>
+</html>
+=======
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Economic & Labor Analyst | Deny Mishraa</title>
+
+  <meta name="description"
+        content="Economic and labor market analytics by Deny Mishraa. R-powered quantitative tools, econometrics, labor data, and policy-focused insights." />
+
+  <link rel="icon" type="image/x-icon" href="https://static.photos/technology/200x200/42">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f172a',
+            cyan: '#06b6d4',
+            purple: '#8b5cf6',
+            emerald: '#10b981',
+            rose: '#f43f5e'
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-950 text-slate-200 antialiased">
+
+  <custom-navbar></custom-navbar>
+  <custom-hero></custom-hero>
+  <tools-section></tools-section>
+  <about-section></about-section>
+  <contact-section></contact-section>
+  <custom-footer></custom-footer>
+
+  <script src="components/navbar.js"></script>
+  <script src="components/hero.js"></script>
+  <script src="components/tools-section.js"></script>
+  <script src="components/about-section.js"></script>
+  <script src="components/contact-section.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="script.js"></script>
+  <script>
+    feather.replace();
+  </script>
+</body>
+</html>
+================= NAVBAR ================= -->
+<header class="fixed w-full z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <span class="font-bold tracking-tight text-slate-900">
+      Deny Mishraa
+    </span>
+    <nav class="flex gap-6 text-sm font-medium">
+      <a href="#tools" class="hover:text-secondary">Tools</a>
+      <a href="#about" class="hover:text-secondary">About</a>
+      <a href="#contact" class="hover:text-secondary">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="h-20"></div>
+
+<!-- ================= HERO ================= -->
+<section class="py-24 text-center">
+  <h1 class="text-5xl md:text-6xl font-bold text-slate-900 mb-6">
+    Economic & Labor Analyst
+  </h1>
+  <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+    Quantitative labor market analysis, econometrics, and
+    R-powered data tools for evidence-based policy and decision-making.
+  </p>
+</section>
+
+<!-- ================= TOOLS ================= -->
+<section id="tools" class="relative py-28 overflow-hidden">
+
+  <!-- Quantitative Watermark Background -->
+  <div class="absolute inset-0 opacity-20 pointer-events-none">
+    <svg viewBox="0 0 1200 600" class="w-full h-full">
+      <polyline points="0,420 150,360 300,380 450,300 600,260 750,220 900,180 1050,140 1200,120"
+                fill="none" stroke="#0f172a" stroke-width="4"/>
+      <polyline points="0,460 200,420 400,390 600,340 800,300 1000,260 1200,220"
+                fill="none" stroke="#06b6d4" stroke-width="3"/>
+      <polyline points="0,500 180,480 360,440 540,400 720,360 900,320 1200,280"
+                fill="none" stroke="#f59e0b" stroke-width="3"/>
+      <text x="70" y="120" fill="#0f172a" font-size="28">R² = 0.982</text>
+      <text x="70" y="160" fill="#0f172a" font-size="28">σ² = 1.41</text>
+      <text x="70" y="200" fill="#0f172a" font-size="28">β̂ ≠ 0</text>
+    </svg>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+    <div class="text-center mb-20">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Quantitative Tools
+      </h2>
+      <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+        Interactive analytical tools built in R Shiny for labor economics,
+        business dynamics, and real-time macroeconomic data exploration.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- Tool 1 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">Business Formation Statistics</h3>
+        <p class="text-slate-600 mb-6">
+          Explore U.S. entrepreneurial activity using Census BFS data.
+          Analyze startup dynamics, regional patterns, and business momentum.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-secondary to-amber-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+      <!-- Tool 2 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">QCEW Statewide Ranking</h3>
+        <p class="text-slate-600 mb-6">
+          Rank U.S. states by employment, wages, and industry concentration
+          using BLS QCEW data and econometric indicators.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-accent to-cyan-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+      <!-- Tool 3 -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 border hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold mb-3">FRED Web Search</h3>
+        <p class="text-slate-600 mb-6">
+          Intelligent interface for searching and visualizing Federal Reserve
+          Economic Data (FRED) for forecasting and policy analysis.
+        </p>
+        <a href="#"
+           class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-green-600 text-white font-semibold">
+          Launch Tool
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-28 bg-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-4xl font-bold mb-6">About</h2>
+    <p class="text-lg text-slate-600 leading-relaxed">
+      I am an Economic Analyst specializing in labor market analysis,
+      econometrics, and applied data science. My work focuses on translating
+      complex economic data into actionable insights for policymakers,
+      researchers, and decision-makers.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-28 bg-slate-900 text-white text-center">
+  <h2 class="text-4xl font-bold mb-6">Contact</h2>
+  <p class="text-lg text-slate-300 mb-10">
+    Interested in collaboration or research opportunities?
+  </p>
+
+  <div class="flex justify-center gap-8">
+    <a href="mailto:ddshmishra@gmail.com" class="hover:text-secondary">Email</a>
+    <a href="https://github.com/Deny-Mishra" target="_blank" class="hover:text-secondary">GitHub</a>
+    <a href="https://www.linkedin.com/in/deny-mishraa-b4207b256/" target="_blank" class="hover:text-secondary">LinkedIn</a>
+  </div>
+</section>
+
+<script>
+  feather.replace();
+</script>
+
+</body>
+</html>
